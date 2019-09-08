@@ -48,3 +48,30 @@ They can be categorized by the number of limbs they use
 |3| servo motor |a servo motor is a actuator that allow for precise control of angular or linear position, velocity and acceleration.Servo Motor can rotate the HCSR Module by 90 degrees in each direction| www.freetronics.com|
 |4| stepper motor| motors with the special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.Stepper motors are the class of widely used engines in many applications such as 3Dprinters. They are also widely used in robotics they convert an electric pulse in a defined angular movement called steps. The stepper motors do not require feedback loop to ensure precise movement|www.freetronic.com|
 |5| IR sensors|In walking robots the infrared sensors are used to sense the obstacles coming in between the path of robot. They are used to control and enable the appropriate behavior and function effectively. An IR sensor is the device which emits in order to sense some aspects of surrounding which detects IR radiation falling on it.|https://binged.it/2Uy0pM7|
+|6| Female Dc power adapter |If you need to connect a DC power wall wart to a board that doesn't have a DC jack - this adapter will come in very handy! There is a 2.1mm DC jack on one end, and a screw terminal block on the other. The terminals are labeled with positive/negative assuming a positive-tip configuration (which is the most common)|
+## The mechanism behind the working of walking robot
+* When the walking robot is powered on, both the motors of the robot will run normally and the robot moves forward. During this time, the IR sensors continuously calculate the number of footsteps and even which leg to put forward. This information is processed by the Arduino.
+* If the distance between the walking robot and the obstacle is less than 15cm, the Robot stops and scans in left and right directions for new distance using Servo Motor and IR Sensor.
+* If the distance towards the left side is more than that of the right side, the robot will prepare for a left turn. But first, it backs up a little bit and then activates the Left leg Motor in reversed in direction. Similarly, if the right distance is more than that of the left distance, the Robot prepares right rotation. This process continues forever and the robot keeps on moving without hitting any obstacle.
+* We describe the design and control of a four legged walking robot, 500 g in weight and 15cm × 15 cm × 25 cm in size. Each leg consists of two actuators that are bonded at the free end by a flexure and end-effectors. The robot generates stick-slip locomotion when applying saw tooth shaped voltage signals. Friction between legs and a contact surface is analyzed by using the Coulomb friction model. Locomotion characteristics are measured in several experiments. The robot was driven with frequencies up to 75 Hz, and a maximum velocity of 65 mm/s was obtained at two frequencies: 45 Hz with 190 Vpp (peak to peak voltage) driving voltage and 60 Hz with 170 Vpp driving voltage, respectively.
+* A leg mechanism (walking mechanism) is a mechanical system designed to provide a propulsive force by intermittent frictional contact with the ground Mechanical legs are linkages that can have one or more actuators, and can perform simple planar or complex motion.
+* The trajectory for every joint can be calculated using the inverse kinematics theory, in such a way that the robots where able to walk and keep their balance simultaneously. During the walking process, robots walk depending on the pre-designed trajectories. The trajectories can be attained by experience or some offline optimization method. But the limitation is the pre-designed trajectories are unchangeable.
+* Principle and method of speed control for dynamic walking
+1. Speed control method with adaptive regulation of step length
+1. Speed control principle by regulation of input energy, which is implemented by regulation of the force of ground push
+1. Walking by kinematics extension from simplified model to complete mod
+
+* Mechanical Hardware Structure:The mechanical design drawings have been created as in three dimension (3D) mode by using the AutoCAD software. The process of shaping the brackets basically involved cutting, bending, drilling, and filing in order to form the shape of each component. The completed bipedal robot design outlook and the complete physical assembled mechanical structure
+## reference 
+* https://doi.org/10.1016/j.robot.2014.11.017  
+* https://www.quora.com/
+* https://www.online-sciences.com/robotics/legged-robots-features-types-uses-advantages-and-disadvantages/
+*https://www.google.com/searchq=nuts+and+bolts&rlz=1C1NHXL_enIN826IN826&oq=nuts+and+bo&aqs=chrome.0.0j69i57j0l4.5023j0j0&sourceid=chrome&ie=UTF-8
+* https://www.electronicshub.org/obstacle-avoiding-robot-arduino/
+* https://journals.sagepub.com/doi/10.1177/0278364906069150
+* https://commons.wikimedia.org/wiki/Category:Leg_mechanism
+* https://vlab.amrita.edu/?sub=3&brch=257&sim=1669&cnt=1
+* https://doi.org/10.1016/j.robot.2014.11.017
+* https://www.sciencedirect.com/science/article/abs/pii/S0921889014002917
+
+
