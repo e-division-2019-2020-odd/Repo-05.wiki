@@ -20,7 +20,7 @@ the information regarding the source is collected by the following source:
 * this project design of the leg drive mechanism, hardware architecture and the leg control methods for walking machines. the body of knowledge that applies robots is quite well developed
 * the difficulty factor in building a legged robot is also considerably higher than that for a wheeled robot.
 * In designing a walking robot, a power supply issue must be considered, which is the required power to generate movement of the joint using a servomotor and the required of a suitable algorithm to enable the robot to move.    
-*In addition, the use of suitable devices to allow users to move the robot also should be considered. The objective of this study is to develop the walking robot using minimum number of servomotor. 
+* In addition, the use of suitable devices to allow users to move the robot also should be considered. The objective of this study is to develop the walking robot using minimum number of servomotor. 
 *The minimum number of servomotor allows the walking robot to minimize the power consumption while construct a program that can produce coordination of multi-degree of freedom for the movement of the robot.
 ## Types of walking robot 
 They can be categorized by the number of limbs they use
@@ -45,12 +45,12 @@ https://commons.wikimedia.org/wiki/Category:Animations_of_leg_mechanisms
 ## list of components and sub-components used for the project with the detailed information about the working principle,construction,interaction aspects.
 |sl.no| components/part uses| mechanism and principle identified| links| pictures|
 |---|---|---|---|----|
-|1| ardunio mega|arduino is an open source micro controller which can be programmed Arduino Uno is an ATmega 328p Microcontroller based prototyping board.it processes the input data and give output commands.| www.forum.arduino.cc| |
-|2| dc motor| electrical machine which converts electrical energy in to mechanical chassis.For the Multidirectional Movement of the Petbot, So as to give the User a Pet pulls guiding experience.|www.electronic-tutorials.com| |
-|3| servo motor |a servo motor is a actuator that allow for precise control of angular or linear position, velocity and acceleration.Servo Motor can rotate the HCSR Module by 90 degrees in each direction| www.freetronics.com| |
-|4| stepper motor| motors with the special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.Stepper motors are the class of widely used engines in many applications such as 3Dprinters. They are also widely used in robotics they convert an electric pulse in a defined angular movement called steps. The stepper motors do not require feedback loop to ensure precise movement|www.freetronic.com||
-|5| IR sensors|In walking robots the infrared sensors are used to sense the obstacles coming in between the path of robot. They are used to control and enable the appropriate behavior and function effectively. An IR sensor is the device which emits in order to sense some aspects of surrounding which detects IR radiation falling on it.|https://binged.it/2Uy0pM7| |
-|6| Female Dc power adapter |If you need to connect a DC power wall wart to a board that doesn't have a DC jack - this adapter will come in very handy! There is a 2.1mm DC jack on one end, and a screw terminal block on the other. The terminals are labeled with positive/negative assuming a positive-tip configuration (which is the most common)| | |
+|1| ardunio mega|arduino is an open source micro controller which can be programmed Arduino Uno is an ATmega 328p Microcontroller based prototyping board.it processes the input data and give output commands.| www.forum.arduino.cc|![Aurdino mega 2560](http://www.alselectro.com/images/mega2.jpg) |
+|2| dc motor| electrical machine which converts electrical energy in to mechanical chassis.For the Multidirectional Movement of the Petbot, So as to give the User a Pet pulls guiding experience.|www.electronic-tutorials.com|* ![DC Motor](https://www.electronicscomp.com/image/cache/catalog/dc-geared-motor-center-shaft-white-gearbox-228x228.jpg) |
+|3| servo motor |a servo motor is a actuator that allow for precise control of angular or linear position, velocity and acceleration.Servo Motor can rotate the HCSR Module by 90 degrees in each direction| www.freetronics.com|![Servo Motor](https://hackster.imgix.net/uploads/attachments/543071/blob_sKvliM1hRk.blob?auto=compress%2Cformat&w=400&h=300&fit=min) |
+|4| stepper motor| motors with the special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.Stepper motors are the class of widely used engines in many applications such as 3Dprinters. They are also widely used in robotics they convert an electric pulse in a defined angular movement called steps. The stepper motors do not require feedback loop to ensure precise movement|www.freetronic.com|![Stepper Motor](https://robokits.co.in/bmz_cache/7/76e331394a09d76ceb21bcde1e62a7fb.image.350x262.jpg)|
+|5| IR sensors|In walking robots the infrared sensors are used to sense the obstacles coming in between the path of robot. They are used to control and enable the appropriate behavior and function effectively. An IR sensor is the device which emits in order to sense some aspects of surrounding which detects IR radiation falling on it.|https://binged.it/2Uy0pM7|![IR Sensor](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)  |
+|6| Female Dc power adapter |If you need to connect a DC power wall wart to a board that doesn't have a DC jack - this adapter will come in very handy! There is a 2.1mm DC jack on one end, and a screw terminal block on the other. The terminals are labeled with positive/negative assuming a positive-tip configuration (which is the most common)| |![Female dc power adaptor](https://acura.creativepixel.agency/wp-content/uploads/2018/08/dc-female-2-1.jpg) |
 ## The mechanism behind the working of walking robot
 * When the walking robot is powered on, both the motors of the robot will run normally and the robot moves forward. During this time, the IR sensors continuously calculate the number of footsteps and even which leg to put forward. This information is processed by the Arduino.
   http://www.instructables.com/id/Ardui...
@@ -82,5 +82,3 @@ https://commons.wikimedia.org/wiki/Category:Animations_of_leg_mechanisms
 * https://www.sciencedirect.com/science/article/abs/pii/S0921889014002917
 * https://www.youtube.com/watch?v=1YT_NI-38Dk#action=share
 * https://binged.it/2Uy0pM7
-
-
