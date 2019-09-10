@@ -46,12 +46,26 @@ https://commons.wikimedia.org/wiki/Category:Animations_of_leg_mechanisms
 * Six legged robot
 * Eight legged robot
 ### Control a Cockroach with Arduino
+
+![](https://hackster.imgix.net/uploads/cover_image/file/135578/FMKJNQZIIJ4TIQ4.LARGE.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
  Many insects, cockroaches have antennae which are directly involved in navigation. By stimulating the antennae with variable frequencies (that mimic neural signals) from the Arduino you can make the cockroach think that there is a wall in front of it when there isn't. When that happens the cockroach turns in another direction. Although after a while the cockroach starts ignoring the stimulus and continues walking as if it didn’t have the backpack.
+
+https://www.youtube.com/watch?v=a2-liKQTlNI
+
 ### Petoi Nybble
+
+![](https://hackster.imgix.net/uploads/attachments/626385/slide02_nB8BS2aHIB.png?auto=compress%2Cformat&w=1280&h=960&fit=max)
+
 A laser-cut robot kitten that runs and learns
 Nybble is probably the lightest and fastest robotic cat in the world that really walks. Its motion is driven by an Arduino compatible micro-controller. It stores instinctive "muscle memory" to move around. An optional AI chip, such as Raspberry Pi can be mounted on top of Nybble's back, to help Nybble with perception and decision. You can program in your favorite language, and direct Nybble walk around simply by sending short commands, such as "walk" or "turn left"!
+
+https://docs.google.com/document/d/1D...
+
 ## DIY Projects
  Six leg mechanical spiders can be applicable for the making of robots. It has a wide range of application in the manufacturing of robots. A large version could use existing surveillance technology to convert your television into a real-time look at the world within transmitting range. 3. It would also relay commands from the remote to the spider bike additional frequencies could be used to operate manipulators for retrieving the mail during unfavorable weather or taking the dog out .The mountain roads or other difficulties where ordinary vehicles cannot be moved easily can be replaced by our six-leg mechanical spider.
+
+
 
 https://www.slideshare.net/hassanmehdi97/six-legged-walking-mechanism
 
@@ -65,8 +79,8 @@ https://www.adrive.com/public/AB6q2h/...
 |3| Servo Motor |A servo motor is a actuator that allow for precise control of angular or linear position, velocity and acceleration.Servo Motor can rotate the HCSR Module by 90 degrees in each direction| www.freetronics.com|![Servo Motor](https://hackster.imgix.net/uploads/attachments/543071/blob_sKvliM1hRk.blob?auto=compress%2Cformat&w=400&h=300&fit=min) |
 |4| Stepper Motor| Motors with the special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.Stepper motors are the class of widely used engines in many applications such as 3Dprinters. They are also widely used in robotics they convert an electric pulse in a defined angular movement called steps. The stepper motors do not require feedback loop to ensure precise movement|www.freetronic.com|![Stepper Motor](https://robokits.co.in/bmz_cache/7/76e331394a09d76ceb21bcde1e62a7fb.image.350x262.jpg)|
 |5| IR sensors|In walking robots the infrared sensors are used to sense the obstacles coming in between the path of robot. They are used to control and enable the appropriate behavior and function effectively. An IR sensor is the device which emits in order to sense some aspects of surrounding which detects IR radiation falling on it.|https://binged.it/2Uy0pM7|![IR Sensor](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)  |
-|6|Diodes|The IR transmitter and photo diode are used as a photo sensor pair which can be used for detecting the specified path for the movement of line follower robot while walking. |https://www.electrical4u.com||
-|7|Jumper Wires|Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.| http://blog.sparkfuneducation.com | |
+|6|Diodes|The IR transmitter and photo diode are used as a photo sensor pair which can be used for detecting the specified path for the movement of line follower robot while walking. |https://www.electrical4u.com|![Diodes](https://circuitdigest.com/sites/default/files/field/image/Different-types-of-Diodes.jpg)|
+|7|Jumper Wires|Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.| http://blog.sparkfuneducation.com |![Jumper wires](https://robu.in/wp-content/uploads/2017/06/30pcs-Flexible-Breadboard-Jumper-Wires.png) |
 ### As per the little survey the information collected are of the year 2019-2020.
 ## The Mechanism Behind The Working Of Walking Robot
 * When the walking robot is powered on, both the motors of the robot will run normally and the robot moves forward. During this time, the IR sensors continuously calculate the number of footsteps and even which leg to put forward. This information is processed by the Arduino.
@@ -109,3 +123,4 @@ https://www.adrive.com/public/AB6q2h/...
 * https://www.youtube.com/watch?v=1YT_NI-38Dk#action=share
 * https://binged.it/2Uy0pM7
 * https://www.electrical4u.com
+* https://hackster.imgix.net/uploads/image/file/135550/FMKJNQZIIJ4TIQ4.LARGE.jpg?auto=compress%2Cformat&w=680&h=510&fit=max
