@@ -51,6 +51,7 @@ _Design a walking robot which must be safe and it should not have any sharp edge
 ## Conceptual Design 2
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/IMG_20190925_181357.jpg)
+![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/IMG_20190925_215507.jpg)
 
 
                                                                      
