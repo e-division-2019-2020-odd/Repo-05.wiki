@@ -10,11 +10,8 @@ _Design a walking robot which must be safe and it should not have any sharp edge
 |**sensing obstacle**|**ack**|
 |**controlling the walking mechanism**|**movement of robot**|
 ## Black Box Model
+![BLACK BOX MODEL](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/IMG_20190925_171341.jpg)
 
-## Walking bot
-* **electrical energy-------------->mechanical energy**
-*  **sensing obstacle--------------->ack**
-* **controlling the walking mechanism-------------->movement of robot[left,right,forward,backward]**
  # * List Of Functions
 1. walking
 1. sensing
@@ -23,4 +20,5 @@ _Design a walking robot which must be safe and it should not have any sharp edge
 1. motion controllers
 1. ack
 1. mobililty
+
                                                                      
