@@ -11,7 +11,7 @@ _Design a walking robot which must be safe and it should not have any sharp edge
 |**controlling the walking mechanism**|**movement of robot**|
 ## Black Box Model
 
-## walking bot
+## Walking bot
 * **electrical energy-------------->mechanical energy**
 *  **sensing obstacle--------------->ack**
 * **controlling the walking mechanism-------------->movement of robot[left,right,forward,backward]**
