@@ -37,7 +37,7 @@ _Design a walking robot which must be safe and it should not have any sharp edge
 
 | Function| Mean 1| Mean 2| Mean 3| Mean 3|
 | ----| ----| ----| ----| ----|
-|Walking mechanism| Klann mechanism| Plantigrade mechanism| | |
+|Walking mechanism| Klann mechanism| Plantigrade mechanism| Linkage mechanism,Pin joint | |
 |Components used in walking mechanism | Servo motors| Dc motors| Stepper motor| Wider rowing machine|
 |Motion controlled by controllers| Gesture control| Bluetooth| LED| Wifi module|
 |Sensing| Photoelectric sensors| PIR sensors| IR sensors| LED Sensors|
