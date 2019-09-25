@@ -9,21 +9,47 @@ _Design a walking robot which must be safe and it should not have any sharp edge
 | Electrical energy|mechanical energy|
 | Sensing Obstacle| ACK|
 | Controlling the walking mechanism| Movement of robot|
+
 ## Black Box Model
+
 ![BLACK BOX MODEL](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/IMG_20190925_171341.jpg)
 
 ##  List Of Functions
-1. Walking
-1. Sensing
-1. Sensing the obstacle
-1. Sensing the elevation and depression
-1. Motion controllers
-1. ACK
-1. Mobililty
+|SL.NO| Functions|
+|----| ----|
+|1| Walking|
+|2| Sensing|
+|3| Sensing the obstacle|
+|4| Sensing the elevation and depression|
+|5| Motion controllers|
+|6|  ACK|
+|7| Mobililty|
+
+## Function Tree
+
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/IMG_20190925_182058.jpg)
+
+## Glass Box Representation Of The System In Terms Of Functional Blocks
+
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/IMG_20190925_182033.jpg)
-![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/IMG_20190925_182033.jpg)
+
+## Morphological Chart
+
+| Function| Mean 1| Mean 2| Mean 3| Mean 3|
+| ----| ----| ----| ----| ----|
+|Walking mechanism| Klann mechanism| Plantigrade mechanism| | |
+|Components used in walking mechanism | Servo motors| Dc motors| Stepper motor| Wider rowing machine|
+|Motion controlled by controllers| Gesture control| Bluetooth| LED| Wifi module|
+|Sensing| Photoelectric sensors| PIR sensors| IR sensors| LED Sensors|
+|ACK| Audio message | Video message | Voice massage | Physical message|
+|Activation of robot | Buttons | Sensors | Mobile App | Remote |
+
+## Conceptual Design 1
+
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/IMG_20190925_181637.jpg)
+
+## Conceptual Design 2
+
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/IMG_20190925_181357.jpg)
 
 
