@@ -35,7 +35,7 @@ _Design a walking robot which must be safe and it should not have any sharp edge
 
 ## Morphological Chart
 
-| Function| Mean 1| Mean 2| Mean 3| Mean 3|
+| Function| Mean 1| Mean 2| Mean 3| Mean 4|
 | ----| ----| ----| ----| ----|
 |Walking mechanism| Klann mechanism| Plantigrade mechanism| Linkage mechanism,Pin joint | |
 |Components used in walking mechanism | Servo motors| Dc motors| Stepper motor| Wider rowing machine|
@@ -55,6 +55,10 @@ _Design a walking robot which must be safe and it should not have any sharp edge
 
 ## Conceptual Design 3
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/IMG_20190925_215507.jpg)
+
+
+## Conceptual Design 4
+
 
 
                                                                      
