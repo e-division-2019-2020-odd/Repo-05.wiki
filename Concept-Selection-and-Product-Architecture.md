@@ -35,7 +35,7 @@
 |1|Safe|
 | |Ease to use|
  ||Cost efficient|
-| |Extra feature|
+ ||Extra feature|
  ||Attractive|
 |||||
 |2| Safe|
