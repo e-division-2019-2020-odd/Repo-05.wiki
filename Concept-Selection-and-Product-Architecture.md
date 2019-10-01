@@ -72,7 +72,7 @@
 
 
 
-
+## Function tree VS Component Hierarchy :
 
 
 
@@ -117,16 +117,6 @@
 |Subsystem 5|Energy|||||
 ||Material |||||
 ||Spatial Arrangement|||||
-
-
-
-
-
-
-
-
-
-
 
 
 
