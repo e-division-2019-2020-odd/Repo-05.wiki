@@ -9,52 +9,52 @@
 
 |Objectives| Weightage|
 |----|----|
-| Safe||
-| Ease to use||
-| Cost efficient||
-| Extra feature||
-| Attractive||
+| Safe|10|
+| Ease to use|08|
+| Cost efficient|06|
+| Extra feature|04|
+| Attractive|03|
 
 ## PUGH Chart
 |Objectives| Design Idea 1| Design Idea 2 |Design Idea 3|Design Idea 4|
 |----|----|----|----|----|
-| Safe|||||
-| Ease to use|||||
-| Cost efficient|||||
-| Extra feature|||||
-| Attractive| ||||
-|+ SCORE|||||
-|- SCORE||||
-|TOTAL|||||
+| Safe|-|Datum|+|++|
+| Ease to use|-|Datum|00|-|
+| Cost efficient|--|Datum|-|++|
+| Extra feature|+|Datum|00|++|
+| Attractive|+ |Datum|+|+|
+|+ SCORE|+07|00|+13|+43|
+|- SCORE|-30|00|-06|-08|
+|TOTAL|-23|00|+07|+35|
 
-## The Best Concept Selected Is_ Design Idea _
+## The Best Concept Selected Is _Design 4_
 
 ## Justification
 |Design Idea No|Objectives | Score Given |Justification|
 |----|----|----|----|
-|1|Safe|
-| |Ease to use|
- ||Cost efficient|
- ||Extra feature|
- ||Attractive|
+|1|Safe|-|As the bot performs flipping action during its motion , Hence its not safe when compared to datum|
+| |Ease to use|-|The motion of the bot is controlled by gesture control,Hence it is not so easy to use when compared to datum|
+ ||Cost efficient|--|The outer surface is covered by high quality metal sheets|
+ ||Extra feature|+|Its has some extra features of rotating its legs by 360 degrees|
+ ||Attractive|+|its is more attractive when compared to datum|
 |||||
-|2| Safe|
-||Ease to use|
-||Cost efficient|
-||Extra feature|
-||Attractive|
+|2| Safe|00|Datum|
+||Ease to use|00|Datum|
+||Cost efficient|00|Datum|
+||Extra feature|00|Datum|
+||Attractive|00|Datum|
 |||||
-|3|Safe|
-||Ease to use|
-||Cost efficient|
-||Extra feature|
-||Attractive|
+|3|Safe|+|its has less sharp edges when compared to datum|
+||Ease to use|00|Both have same complicity of usage| 
+||Cost efficient|-|for the outer surface it require metal sheet|
+||Extra feature|00|Both have same features|
+||Attractive|+|It is more attractive than datum|
 |||||
-|4|Safe|
-||Ease to use|
-||Cost efficient|
-||Extra feature|
-||Attractive|
+|4|Safe|++|It has no sharp edges , Hence it is safe when compared to datum|
+||Ease to use|-|It has some more complicity when compared datum|
+||Cost efficient|++|The body of the bot is made of acrylic sheets|
+||Extra feature|++|It can crawl,rotates its leg about 360 degrees |
+||Attractive|+|It is more attractive when compared to datum|
 
 
 
