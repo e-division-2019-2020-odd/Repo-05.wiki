@@ -61,11 +61,6 @@
 
 
 
-
-
-
-
-
 ## Identified list of Sub-systems :
 
 1. User Input
@@ -77,9 +72,7 @@
 
 ## Function tree VS Component Hierarchy :
 
-
-
-
+![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/untion%20tree%20VS%20Component%20Hierarchy.png)
 
 
 ## System Interaction details table :
