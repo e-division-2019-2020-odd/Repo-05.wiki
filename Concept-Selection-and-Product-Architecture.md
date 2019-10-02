@@ -56,7 +56,7 @@
 ||Extra feature|++|It can crawl,rotates its leg about 360 degrees |
 ||Attractive|+|It is more attractive when compared to datum|
 
-## Clustering of subsystems
+## Clustering Of Subsystems
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/componts.png)
 ## Identified list of Sub-systems :
@@ -66,37 +66,37 @@
 1. sensing
 1. User Output
 
-## Function tree VS Component Hierarchy :
+## Function Tree VS Component Hierarchy :
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/untion%20tree%20VS%20Component%20Hierarchy.png)
 
-## System Interaction details table :
+## System Interaction Details Table :
 
 ||Interactions|Subsystem 2|Subsystem 3|Subsystem 4|
 |----|----|----|----|----|
-||Data||||
-|Subsystem 1|Energy||||
+||Data|Yes|Yes|Yes|
+|Subsystem 1|Energy|Yes|No|Yes|
 ||Material |No|No|No|
 ||Spatial Arrangement||||
 
 
 ||Interactions|Subsystem 1|Subsystem 3|Subsystem 4|
 |----|----|----|----|----|
-||Data||||
-|Subsystem 2|Energy||||
+||Data|No|Yes|Yes|
+|Subsystem 2|Energy|No|Yes|Yes|
 ||Material |No|No|No|
 ||Spatial Arrangement||||
 
 ||Interactions|Subsystem 1|Subsystem 2|Subsystem 4|
 |----|----|----|----|----|
-||Data||||
-|Subsystem 3|Energy||||
+||Data|No|No|Yes|
+|Subsystem 3|Energy|No|No|Yes|
 ||Material |No|No|No|
 ||Spatial Arrangement||||
 
 ||Interactions|Subsystem 1|Subsystem 2|Subsystem 3|
 |----|----|----|----|----|
-||Data||||
-|Subsystem 4|Energy||||
+||Data|No|No|No|
+|Subsystem 4|Energy|No|No|No|
 ||Material |No|No|No|
 ||Spatial Arrangement||||
 
