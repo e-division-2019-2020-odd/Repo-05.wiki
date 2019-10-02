@@ -58,7 +58,7 @@
 
 ## Clustering of subsystems
 
-
+![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/componts.png)
 
 
 ## Identified list of Sub-systems :
@@ -71,8 +71,6 @@
 
 
 ## Function tree VS Component Hierarchy :
-
-![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/untion%20tree%20VS%20Component%20Hierarchy.png)
 
 
 ## System Interaction details table :
