@@ -68,7 +68,10 @@
 
 ## Identified list of Sub-systems :
 
-
+1. User Input
+1. Operating system
+1. sensing
+1. User Output
 
 
 
@@ -81,42 +84,36 @@
 
 ## System Interaction details table :
 
-||Interactions|Subsystem 2|Subsystem 3|Subsystem 4|Subsystem 5|
-|----|----|----|----|----|----|
-||Data|||||
-|Subsystem 1|Energy|||||
-||Material |||||
-||Spatial Arrangement|||||
+||Interactions|Subsystem 2|Subsystem 3|Subsystem 4|
+|----|----|----|----|----|
+||Data||||
+|Subsystem 1|Energy||||
+||Material ||||
+||Spatial Arrangement||||
 
 
-||Interactions|Subsystem 1|Subsystem 3|Subsystem 4|Subsystem 5|
-|----|----|----|----|----|----|
-||Data|||||
-|Subsystem 2|Energy|||||
-||Material |||||
-||Spatial Arrangement|||||
+||Interactions|Subsystem 1|Subsystem 3|Subsystem 4|
+|----|----|----|----|----|
+||Data||||
+|Subsystem 2|Energy||||
+||Material ||||
+||Spatial Arrangement||||
 
-||Interactions|Subsystem 1|Subsystem 2|Subsystem 4|Subsystem 5|
-|----|----|----|----|----|----|
-||Data|||||
-|Subsystem 3|Energy|||||
-||Material |||||
-||Spatial Arrangement|||||
+||Interactions|Subsystem 1|Subsystem 2|Subsystem 4|
+|----|----|----|----|----|
+||Data||||
+|Subsystem 3|Energy||||
+||Material ||||
+||Spatial Arrangement||||
 
-||Interactions|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 5|
-|----|----|----|----|----|----|
-||Data|||||
-|Subsystem 4|Energy|||||
-||Material |||||
-||Spatial Arrangement|||||
+||Interactions|Subsystem 1|Subsystem 2|Subsystem 3|
+|----|----|----|----|----|
+||Data||||
+|Subsystem 4|Energy||||
+||Material ||||
+||Spatial Arrangement||||
 
 
-||Interactions|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
-|----|----|----|----|----|----|
-||Data|||||
-|Subsystem 5|Energy|||||
-||Material |||||
-||Spatial Arrangement|||||
 
 
 
