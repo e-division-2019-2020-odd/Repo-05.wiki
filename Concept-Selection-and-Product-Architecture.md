@@ -88,7 +88,7 @@
 |----|----|----|----|----|
 ||Data||||
 |Subsystem 1|Energy||||
-||Material ||||
+||Material |No|No|No|
 ||Spatial Arrangement||||
 
 
@@ -96,21 +96,21 @@
 |----|----|----|----|----|
 ||Data||||
 |Subsystem 2|Energy||||
-||Material ||||
+||Material |No|No|No|
 ||Spatial Arrangement||||
 
 ||Interactions|Subsystem 1|Subsystem 2|Subsystem 4|
 |----|----|----|----|----|
 ||Data||||
 |Subsystem 3|Energy||||
-||Material ||||
+||Material |No|No|No|
 ||Spatial Arrangement||||
 
 ||Interactions|Subsystem 1|Subsystem 2|Subsystem 3|
 |----|----|----|----|----|
 ||Data||||
 |Subsystem 4|Energy||||
-||Material ||||
+||Material |No|No|No|
 ||Spatial Arrangement||||
 
 
