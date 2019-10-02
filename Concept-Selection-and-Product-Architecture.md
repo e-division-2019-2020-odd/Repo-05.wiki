@@ -59,8 +59,6 @@
 ## Clustering of subsystems
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/componts.png)
-
-
 ## Identified list of Sub-systems :
 
 1. User Input
@@ -68,10 +66,8 @@
 1. sensing
 1. User Output
 
-
-
 ## Function tree VS Component Hierarchy :
-
+![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/componts.png)
 
 ## System Interaction details table :
 
