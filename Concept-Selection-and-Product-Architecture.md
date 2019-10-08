@@ -71,32 +71,32 @@
 
 ## System Interaction Details Table :
 
-||Interactions|Subsystem 2|Subsystem 3|Subsystem 4|
+||Interactions|operating system|sensing|User output|
 |----|----|----|----|----|
 ||Data|Yes|Yes|Yes|
-|Subsystem 1|Energy|Yes|No|Yes|
+|User input|Energy|Yes|No|Yes|
 ||Material |No|No|No|
 ||Spatial Arrangement||||
 
 
-||Interactions|Subsystem 1|Subsystem 3|Subsystem 4|
+||Interactions|User input|Sensing|User output|
 |----|----|----|----|----|
 ||Data|No|Yes|Yes|
-|Subsystem 2|Energy|No|Yes|Yes|
+|operating system|Energy|No|Yes|Yes|
 ||Material |No|No|No|
 ||Spatial Arrangement||||
 
-||Interactions|Subsystem 1|Subsystem 2|Subsystem 4|
+||Interactions|User input|operating system|User output|
 |----|----|----|----|----|
 ||Data|No|No|Yes|
-|Subsystem 3|Energy|No|No|Yes|
+|sensing|Energy|No|No|Yes|
 ||Material |No|No|No|
 ||Spatial Arrangement||||
 
-||Interactions|Subsystem 1|Subsystem 2|Subsystem 3|
+||Interactions|User input|operating system|Sensing|
 |----|----|----|----|----|
 ||Data|No|No|No|
-|Subsystem 4|Energy|No|No|No|
+|User output|Energy|No|No|No|
 ||Material |No|No|No|
 ||Spatial Arrangement||||
 
