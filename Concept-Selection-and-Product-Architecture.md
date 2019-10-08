@@ -76,7 +76,7 @@
 ||Data     |Yes|Yes|Yes|
 |User input|Energy|Yes|No|Yes|
 ||Material |No|No|No|
-||Spatial Arrangement||||
+||Spatial Arrangement|No|No|No|
 
 
 ||Interactions|User input|Sensing|User output|
@@ -84,21 +84,21 @@
 ||Data           |No|Yes|Yes|
 |operating system|Energy|No|Yes|Yes|
 ||Material       |No|No|No|
-||Spatial Arrangement||||
+||Spatial Arrangement|No|No|No|
 
 ||Interactions|User input|operating system|User output|
 |----|----|----|----|----|
 ||Data         |No|No|Yes|
 |sensing|Energy|No|No|Yes|
 ||Material     |No|No|No|
-||Spatial Arrangement||||
+||Spatial Arrangement|No|No|No|
 
 ||Interactions|User input|operating system|Sensing|
 |----|----|----|----|----|
 ||Data      |No|No|No|
 |User output|Energy|No|No|No|
 ||Material  |No|No|No|
-||Spatial Arrangement||||
+||Spatial Arrangement|No|No|No|
 
 
 
