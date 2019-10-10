@@ -34,8 +34,8 @@
 |----|----|----|----|
 |1|Safe|-|As the bot performs flipping action during its motion , Hence its not safe when compared to datum|
 | |Ease to use|-|The motion of the bot is controlled by gesture control,Hence it is not so easy to use when compared to datum|
- ||Crawling |--|The outer surface is covered by high quality metal sheets|
- ||Extra feature|+|Its has some extra features of rotating its legs by 360 degrees|
+ ||Cost efficient |--|The outer surface is covered by high quality metal sheets|
+ ||Crawling |+|Its has some extra features of rotating its legs by 360 degrees|
  ||Attractive|+|its is more attractive when compared to datum|
 |||||
 |2| Safe|00|Datum|
