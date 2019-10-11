@@ -20,12 +20,12 @@
 |----|----|----|----|----|
 | Safe|-|Datum|+|++|
 | Ease to use|-|Datum|00|-|
-| Cost efficient|--|Datum|-|++|
+| Cost efficient|--|Datum|-|--|
 | Crawling |+|Datum|00|++|
 | Attractive|+ |Datum|+|+|
-|+ SCORE|+07|00|+13|+43|
-|- SCORE|-30|00|-06|-08|
-|TOTAL|-23|00|+07|+35|
+|+ SCORE|+07|00|+13|+31|
+|- SCORE|-30|00|-06|-20|
+|TOTAL|-23|00|+07|+11|
 
 ## The Best Concept Selected Is _Design 4_
 
@@ -52,7 +52,7 @@
 |||||
 |4|Safe|++|It has no sharp edges , Hence it is safe when compared to datum|
 ||Ease to use|-|It has some more complicity when compared datum|
-||Cost efficient|++|The body of the bot is made of acrylic sheets|
+||Cost efficient|--|The datum will use dc motor for the mechanism where as this uses high torque 6 servo motors|
 ||Crawling |++|It can crawl,rotates its leg about 360 degrees |
 ||Attractive|+|It is more attractive when compared to datum|
 
