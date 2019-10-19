@@ -15,6 +15,7 @@
 |11.|	Heat Sink Square|	Muiltcomp MC33270 ||	4||00|	
 |12.|	PCB	|	||	2||00|	
 ## Circuit Diagram Of Leg Movement
+![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/leg%20movement.jpg?raw=true)
 
 ## Flow Chart Of Leg Movement
 
