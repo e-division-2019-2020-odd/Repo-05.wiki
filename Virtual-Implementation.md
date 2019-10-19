@@ -14,3 +14,12 @@
 |10.|	Nuts and bolts|	metal	||	32||00|	
 |11.|	Heat Sink Square|	Muiltcomp MC33270 ||	4||00|	
 |12.|	PCB	|	||	2||00|	
+## Circuit Diagram Of Leg Movement
+
+## Flow Chart Of Leg Movement
+
+## Circuit Diagram Of Sensing
+
+## Flow Chart Of Sensing
+
+## Full Circuit Diagram
