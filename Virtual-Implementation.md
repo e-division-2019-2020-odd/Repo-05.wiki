@@ -15,7 +15,7 @@
 |11.|	Heat Sink Square|	Muiltcomp MC33270 ||	4||00|	
 |12.|	PCB	|	||	2||00|
 |13.| LED|||1||00|
-|14.| Adapter |||1||220| 	
+|14.| Adapter ||12volt,2amp max|1||200| 	
 ## Circuit Diagram Of Leg Movement
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/walking%20new.PNG?raw=true)
 
