@@ -20,9 +20,8 @@
 ## Flow Chart Of Leg Movement
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/flowchart%20walking.PNG?raw=true)
 
-
 ## Circuit Diagram Of Sensing
-
+![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/sensing%20neww.PNG?raw=true)
 
 ## Flow Chart Of Sensing
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/flowchart%20sensing.PNG?raw=true)
