@@ -8,7 +8,7 @@
 
 ### #include<Wire.h>
 
-###  Adafruit_PWMServoDriver pwm=Adafruit_PWMServoDriver();
+###  #Adafruit_PWMServoDriver pwm=Adafruit_PWMServoDriver();
 
 ###  #define MIN_PULSEWIDTH 650
 
