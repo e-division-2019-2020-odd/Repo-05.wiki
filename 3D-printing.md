@@ -5,3 +5,4 @@
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/NUT.png)
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/SHAFTF.png)
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/foot.png)
+![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/full.PNG)
