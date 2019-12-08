@@ -13,16 +13,16 @@
 |9.|	Nuts and bolts|	metal	||	32||00|	
 |10.| Adapter ||12volt,2amp max|1||200| 	
 ## Circuit Diagram Of Leg Movement
-
+![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/3servo.jpg?raw=true)
 
 ## Flow Chart Of Leg Movement
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/flowchart%20walking.PNG?raw=true)
 
 ## Circuit Diagram Of Sensing
-
+![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/sensor.jpg?raw=true)
 
 ## Flow Chart Of Sensing
 ![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/flowchart%20sensing.PNG?raw=true)
 
 ## Complete Circuit Diagram
-
+![](https://github.com/e-division-2019-2020-odd/Repo-05/blob/master/full.PNG?raw=true)
