@@ -3,7 +3,7 @@
 |sL.no.|	Part name |	Material|	Description|	Quantity|	Fabrication process| Cost|
 |----|----|----|----|----|----|----|
 	
-|1.|	Servo motor	|(SG90)	|torque: 1.6kg/cm||	12||00||
+|1.|	Servo motor	|(SG90)	||torque: 1.6kg/cm||	12|00||
 |2.|	Jumper wire	|	||	50|||	
 |3.|	Micro controller|	Arduino mega	AT2560	||1||829|	
 |4.|	chassis	|Acrylic sheet |	Upper chassis|	1|	Laser cutting|00|
